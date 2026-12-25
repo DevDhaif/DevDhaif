@@ -6,6 +6,7 @@
 - 💼 I'm a front-end engineer at **ADX** in Riyadh, and I build full systems with **Laravel** and **React**
 - 📱 I made **[Silhom](https://silhom.com)**, an app that reminds you to stay in touch with the people you love
 - 🇸🇦 I maintain **[@dev-dga](https://dev-dga-hub.vercel.app)**, Saudi Arabia's DGA design system as React components
+- 🤖 I use AI to plan, write, test, and ship faster, and I review every result myself
 - 💬 Ask me about **React, Next.js, Laravel, and right-to-left interfaces**
 - 👨‍💻 See all my projects at [devdhaif.vercel.app](https://devdhaif.vercel.app/)
 - 📫 Reach me at **devdhaif@gmail.com**
@@ -27,7 +28,7 @@
       <h3>📱 Silhom | صِلْهُم</h3>
       <p>Reminds you to contact family and friends before too much time passes. Free on the web and Android.</p>
       <p><a href="https://silhom.com">🌐 Website</a> &nbsp; <a href="https://play.google.com/store/apps/details?id=com.silhom.app">▶️ Google Play</a></p>
-      <img src="https://skillicons.dev/icons?theme=light&amp;i=laravel,react,flutter,tailwind" height="32" alt="Laravel, React, Flutter, and Tailwind CSS">
+      <img src="https://skillicons.dev/icons?theme=light&amp;i=laravel,react,tailwind" height="32" alt="Laravel, React, and Tailwind CSS">
     </td>
     <td width="50%" valign="top">
       <a href="https://www.getadx.io/"><img src="https://raw.githubusercontent.com/DevDhaif/DevDhaif/main/assets/getadx.jpg" width="100%" alt="Get ADX home page in Arabic, with a digital signage screen."></a>
@@ -72,17 +73,23 @@ To see the components in a full app, open the [service console demo](https://dev
 
 - 📣 **[Try ADX](https://try-adx.vercel.app/)**: walks a client through launching an ad campaign, with a preview on real screens
 - 📈 **[Miyar Capital](https://miyar-front-end.vercel.app/)**: website for a Saudi investment company
-- 🎓 **[NeelainCom](https://github.com/DevDhaif/forum-10)**: question and answer platform for a college community of about 1,000 users, built with Laravel and Vue
+- 🎓 **[NeelainCom](https://github.com/DevDhaif/forum-10)**: question and answer platform for a college community of about 1,000 users, built with Laravel
 - 🌱 **[Thimar](https://thimar-eight.vercel.app)**: concept fintech site with a returns calculator ([source](https://github.com/DevDhaif/thimar))
 - 🔧 **[Meraki UI](https://github.com/merakiuilabs/merakiui/pull/79)**: right-to-left icon fix, merged into the open source library
 
 <h2 align="center">🛠️ Languages and tools</h2>
 <p align="center">
-  <img src="https://skillicons.dev/icons?theme=light&amp;i=ts,js,react,nextjs,tailwind,vue,flutter,laravel,php,nodejs,postgres,mysql,docker,git&amp;perline=7" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Vue, Flutter, Laravel, PHP, Node.js, PostgreSQL, MySQL, Docker, and Git">
+  <img src="https://skillicons.dev/icons?theme=light&amp;i=ts,js,react,nextjs,tailwind,laravel,nodejs,postgres,mysql,docker,git&amp;perline=11" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Laravel, Node.js, PostgreSQL, MySQL, Docker, and Git">
+</p>
+
+<h3 align="center">🤖 AI tools</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude_Code-f4f2ed?style=for-the-badge&amp;logo=claude" height="32" alt="Claude Code">
+  <img src="https://img.shields.io/badge/ChatGPT-f4f2ed?style=for-the-badge" height="32" alt="ChatGPT">
 </p>
 
 <h2 align="center">📊 GitHub activity</h2>
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=DevDhaif&amp;mode=weekly&amp;theme=default&amp;hide_border=true" height="170" alt="Total contributions and weekly streak">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevDhaif&amp;layout=compact&amp;langs_count=6&amp;theme=default&amp;hide_border=true" height="170" alt="Most used languages">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevDhaif&amp;layout=compact&amp;langs_count=3&amp;hide=vue,php,blade&amp;theme=default&amp;hide_border=true" height="170" alt="Most used languages">
 </p>
