@@ -77,15 +77,29 @@ To see the components in a full app, open the [service console demo](https://dev
 - 🌱 **[Thimar](https://thimar-eight.vercel.app)**: concept fintech site with a returns calculator ([source](https://github.com/DevDhaif/thimar))
 - 🔧 **[Meraki UI](https://github.com/merakiuilabs/merakiui/pull/79)**: right-to-left icon fix, merged into the open source library
 
+## ✍️ Latest articles
+
+- 🔐 **[Next.js vulnerabilities in 2026: why images became a back door](https://devdhaif.vercel.app/blog/post-639370-nextjs-vulnerabilities-in-2026)**
+- 🤖 **[Agentic AI in plain words: when AI does the work for you](https://devdhaif.vercel.app/blog/post-487810-agentic-ai-from-a-model-that-a)**
+
+[Read all my articles](https://devdhaif.vercel.app/blog)
+
 <h2 align="center">🛠️ Languages and tools</h2>
+
+<h3 align="center">Every day</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?theme=light&amp;i=ts,js,react,nextjs,tailwind,laravel,nodejs,postgres,mysql,docker,git&amp;perline=11" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Laravel, Node.js, PostgreSQL, MySQL, Docker, and Git">
+  <img src="https://skillicons.dev/icons?theme=light&amp;i=ts,js,react,nextjs,tailwind,laravel,git" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Laravel, and Git">
+</p>
+
+<h3 align="center">Also used</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?theme=light&amp;i=nodejs,postgres,mysql,docker" height="40" alt="Node.js, PostgreSQL, MySQL, and Docker">
 </p>
 
 <h3 align="center">🤖 AI tools</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/Claude_Code-f4f2ed?style=for-the-badge&amp;logo=claude" height="32" alt="Claude Code">
-  <img src="https://img.shields.io/badge/ChatGPT-f4f2ed?style=for-the-badge" height="32" alt="ChatGPT">
+  <img src="https://img.shields.io/badge/Codex-f4f2ed?style=for-the-badge" height="32" alt="Codex">
 </p>
 
 <h2 align="center">📊 GitHub activity</h2>
