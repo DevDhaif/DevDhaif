@@ -1,15 +1,14 @@
 <a href="https://devdhaif.vercel.app/"><img src="https://raw.githubusercontent.com/DevDhaif/DevDhaif/main/assets/banner.png" width="100%" alt="Dhaifallah, software engineer. A hand-drawn browser window shows the same interface in English, left to right, and in Arabic, right to left."></a>
 
-<h1 align="center">Hi 👋, I'm Dhaifallah</h1>
-<h3 align="center">A software engineer who builds for Arabic and English from day one</h3>
+<h1 align="center">Idea in. Product out. 🚀</h1>
+<h3 align="center">I'm Dhaifallah, a software engineer in Riyadh. I plan web products, build them with React and Next.js, and take them live.</h3>
 
-- 💼 I'm a front-end engineer at **ADX** in Riyadh, and I build full systems with **Laravel** and **React**
-- 📱 I made **[Silhom](https://silhom.com)**, an app that reminds you to stay in touch with the people you love
-- 🇸🇦 I maintain **[@dev-dga](https://dev-dga-hub.vercel.app)**, Saudi Arabia's DGA design system as React components
-- 🤖 I use AI to plan, write, test, and ship faster, and I review every result myself
-- 💬 Ask me about **React, Next.js, Laravel, and right-to-left interfaces**
-- 👨‍💻 See all my projects at [devdhaif.vercel.app](https://devdhaif.vercel.app/)
-- 📫 Reach me at **devdhaif@gmail.com**
+- 💼 Front-end engineer at **ADX** in Riyadh, building the dashboard that runs digital screens
+- 📱 I made **[Silhom](https://silhom.com)**, a web and Android app that reminds you to contact the people you love
+- 🧩 I built **[dev-dga](https://dev-dga-hub.vercel.app)**, 65 React components with 32k+ downloads across 3 npm packages
+- 🤖 I use **Claude Code and Codex** every day, and I connected Silhom to Claude through an MCP server
+- 🧭 I do the product work too: user stories, user flows, testing, and launch
+- 📫 Want to build something together? Write to me at **devdhaif@gmail.com**
 
 <h3 align="center">Connect with me</h3>
 <p align="center">
@@ -35,7 +34,7 @@
       <h3>🖥️ Get ADX</h3>
       <p>Digital signage dashboard: drag-and-drop playlists, an image editor, templates, reports, and role-based access.</p>
       <p><a href="https://www.getadx.io/">🌐 Website</a></p>
-      <img src="https://skillicons.dev/icons?theme=light&amp;i=react,js,tailwind" height="32" alt="React, JavaScript, and Tailwind CSS">
+      <img src="https://skillicons.dev/icons?theme=light&amp;i=react,tailwind" height="32" alt="React and Tailwind CSS">
     </td>
   </tr>
 </table>
@@ -43,7 +42,7 @@
 ## 🇸🇦 @dev-dga: Saudi Arabia's design system in React
 
 [![npm version](https://img.shields.io/npm/v/@dev-dga/react?label=%40dev-dga%2Freact&logo=npm)](https://www.npmjs.com/package/@dev-dga/react)
-[![Total npm downloads](https://img.shields.io/npm/dt/@dev-dga/react?label=downloads&logo=npm)](https://www.npmjs.com/package/@dev-dga/react)
+[![Total npm downloads](https://img.shields.io/npm/dt/@dev-dga/react?label=react%20downloads&logo=npm)](https://www.npmjs.com/package/@dev-dga/react)
 [![MIT license](https://img.shields.io/badge/license-MIT-blue)](https://github.com/DevDhaif/dev-dga-hub/blob/HEAD/LICENSE)
 
 <table>
@@ -52,7 +51,7 @@
       <a href="https://dev-dga-hub.vercel.app"><img src="https://raw.githubusercontent.com/DevDhaif/DevDhaif/main/assets/hub.jpg" width="100%" alt="The dev-dga documentation site, with a building permit form in English and Arabic."></a>
       <h3>🧩 Component library</h3>
       <p>65 accessible React 19 components with native right-to-left support and typed design tokens.</p>
-      <p><a href="https://dev-dga-hub.vercel.app">📖 Docs</a> &nbsp; <a href="https://github.com/DevDhaif/dev-dga-hub">⭐ Star it on GitHub</a></p>
+      <p><a href="https://dev-dga-hub.vercel.app">📖 Docs</a> &nbsp; <a href="https://github.com/DevDhaif/dev-dga-hub">💻 Docs source and issues</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://dev-dga-templates.vercel.app"><img src="https://raw.githubusercontent.com/DevDhaif/DevDhaif/main/assets/templates.jpg" width="100%" alt="The Arabic home page template, with a header, hero, and about section."></a>
@@ -71,11 +70,9 @@ To see the components in a full app, open the [service console demo](https://dev
 
 ## 🗂️ More work
 
-- 📣 **[Try ADX](https://try-adx.vercel.app/)**: walks a client through launching an ad campaign, with a preview on real screens
-- 📈 **[Miyar Capital](https://miyar-front-end.vercel.app/)**: website for a Saudi investment company
-- 🎓 **[NeelainCom](https://github.com/DevDhaif/forum-10)**: question and answer platform for a college community of about 1,000 users, built with Laravel
-- 🌱 **[Thimar](https://thimar-eight.vercel.app)**: concept fintech site with a returns calculator ([source](https://github.com/DevDhaif/thimar))
-- 🔧 **[Meraki UI](https://github.com/merakiuilabs/merakiui/pull/79)**: right-to-left icon fix, merged into the open source library
+- 📣 **[Try ADX](https://try-adx.vercel.app/)**: upload an ad and preview it on a screen before you launch
+- ✍️ **[Portfolio and blog](https://devdhaif.vercel.app/)**: a bilingual site with its own admin dashboard, built with Next.js and Supabase
+- 🎓 **[NeelainCom](https://github.com/DevDhaif/forum-10)**: question and answer platform for a college community of about 1,000 users
 
 ## ✍️ Latest articles
 
@@ -88,22 +85,25 @@ To see the components in a full app, open the [service console demo](https://dev
 
 <h3 align="center">Every day</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?theme=light&amp;i=ts,js,react,nextjs,tailwind,laravel,git" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Laravel, and Git">
+  <img src="https://skillicons.dev/icons?theme=light&amp;i=ts,react,nextjs,tailwind" alt="TypeScript, React, Next.js, and Tailwind CSS">
 </p>
-
-<h3 align="center">Also used</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?theme=light&amp;i=nodejs,postgres,mysql,docker" height="40" alt="Node.js, PostgreSQL, MySQL, and Docker">
-</p>
-
-<h3 align="center">🤖 AI tools</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/Claude_Code-f4f2ed?style=for-the-badge&amp;logo=claude" height="32" alt="Claude Code">
   <img src="https://img.shields.io/badge/Codex-f4f2ed?style=for-the-badge" height="32" alt="Codex">
 </p>
 
+<h3 align="center">Also used</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?theme=light&amp;i=laravel,postgres,supabase" height="40" alt="Laravel, PostgreSQL, and Supabase">
+</p>
+
+<h3 align="center">Learning now</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?theme=light&amp;i=nestjs" height="40" alt="NestJS">
+</p>
+
 <h2 align="center">📊 GitHub activity</h2>
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=DevDhaif&amp;mode=weekly&amp;theme=default&amp;hide_border=true" height="170" alt="Total contributions and weekly streak">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevDhaif&amp;layout=compact&amp;langs_count=3&amp;hide=vue,php,blade&amp;theme=default&amp;hide_border=true" height="170" alt="Most used languages">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevDhaif&amp;layout=compact&amp;langs_count=3&amp;exclude_repo=forum-10,My-Blog,porto,arshdini,Civil-Registry-Search&amp;theme=default&amp;hide_border=true" height="170" alt="Most used languages">
 </p>
