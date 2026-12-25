@@ -1,92 +1,88 @@
-<!-- ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=DevDhaif&count_private=true&show_icons=true&theme=react) -->
-
-<!--  <img width="40%" height="300px" align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devdhaif&langs_count=6" /> -->
-<!--  -->
-<!-- <img width="40%" align="right" src="https://github-readme-stats.vercel.app/api/wakatime?username=devdhaif&langs_count=6" /> -->
-  
-<!-- <img width="40%" align="left" height="300px" src="https://github-readme-stats.vercel.app/api/wakatime?username=devdhaif&langs_count=6" /> -->
+<a href="https://devdhaif.vercel.app/"><img src="https://raw.githubusercontent.com/DevDhaif/DevDhaif/main/assets/banner.png" width="100%" alt="Dhaifallah, software engineer. A hand-drawn browser window shows the same interface in English, left to right, and in Arabic, right to left."></a>
 
 <h1 align="center">Hi 👋, I'm Dhaifallah</h1>
-<h3 align="center">A software engineer & frontend developer.</h3>
-<br>
+<h3 align="center">A software engineer who builds for Arabic and English from day one</h3>
 
+- 💼 I'm a front-end engineer at **ADX** in Riyadh, and I build full systems with **Laravel** and **React**
+- 📱 I made **[Silhom](https://silhom.com)**, an app that reminds you to stay in touch with the people you love
+- 🇸🇦 I maintain **[@dev-dga](https://dev-dga-hub.vercel.app)**, Saudi Arabia's DGA design system as React components
+- 💬 Ask me about **React, Next.js, Laravel, and right-to-left interfaces**
+- 👨‍💻 See all my projects at [devdhaif.vercel.app](https://devdhaif.vercel.app/)
+- 📫 Reach me at **devdhaif@gmail.com**
 
-
-- 🌱 I’m currently learning **Vuejs**
-
-- 👨‍💻 All of my projects are available at [https://devdhaif.vercel.app/](https://devdhaif.vercel.app/)
-
-- 💬 Ask me about **React, Javascript**
-
-- 📫 How to reach me **devdhaif@gmail.com**
-
-<br>
-<hr>
-
-<!-- <p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img width="100%" src="https://github-profile-trophy.vercel.app/?username=devdhaif" alt="devdhaif" /></a> </p> -->
-
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/devdhaif" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="devdhaif" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/dhaifallah-al-farawi-160490203" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="dhaifallah-al-farawi-160490203" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/18254538" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="18254538" height="30" width="40" /></a>
-<a href="https://codesandbox.com/devdhaif" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codesandbox.svg" alt="devdhaif" height="30" width="40" /></a>
+<h3 align="center">Connect with me</h3>
+<p align="center">
+  <a href="https://www.linkedin.com/in/devdhaif"><img src="https://skillicons.dev/icons?theme=light&amp;i=linkedin" height="40" alt="LinkedIn"></a>
+  <a href="https://x.com/devdhaif"><img src="https://skillicons.dev/icons?theme=light&amp;i=twitter" height="40" alt="X"></a>
+  <a href="https://stackoverflow.com/users/18254538"><img src="https://skillicons.dev/icons?theme=light&amp;i=stackoverflow" height="40" alt="Stack Overflow"></a>
+  <a href="https://www.npmjs.com/package/@dev-dga/react"><img src="https://skillicons.dev/icons?theme=light&amp;i=npm" height="40" alt="npm"></a>
 </p>
 
-<hr>
-<br>
+## 🚀 Products I build
 
-<h3 align="center">Languages and Tools:</h3> <br>
-<p align="center"> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>  <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a>  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <kdb> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </kdb> </a> </p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://silhom.com"><img src="https://raw.githubusercontent.com/DevDhaif/DevDhaif/main/assets/silhom.jpg" width="100%" alt="Silhom home page in Arabic, with a circle of family and friends around you."></a>
+      <h3>📱 Silhom | صِلْهُم</h3>
+      <p>Reminds you to contact family and friends before too much time passes. Free on the web and Android.</p>
+      <p><a href="https://silhom.com">🌐 Website</a> &nbsp; <a href="https://play.google.com/store/apps/details?id=com.silhom.app">▶️ Google Play</a></p>
+      <img src="https://skillicons.dev/icons?theme=light&amp;i=laravel,react,flutter,tailwind" height="32" alt="Laravel, React, Flutter, and Tailwind CSS">
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.getadx.io/"><img src="https://raw.githubusercontent.com/DevDhaif/DevDhaif/main/assets/getadx.jpg" width="100%" alt="Get ADX home page in Arabic, with a digital signage screen."></a>
+      <h3>🖥️ Get ADX</h3>
+      <p>Digital signage dashboard: drag-and-drop playlists, an image editor, templates, reports, and role-based access.</p>
+      <p><a href="https://www.getadx.io/">🌐 Website</a></p>
+      <img src="https://skillicons.dev/icons?theme=light&amp;i=react,js,tailwind" height="32" alt="React, JavaScript, and Tailwind CSS">
+    </td>
+  </tr>
+</table>
 
+## 🇸🇦 @dev-dga: Saudi Arabia's design system in React
 
-<br>
+[![npm version](https://img.shields.io/npm/v/@dev-dga/react?label=%40dev-dga%2Freact&logo=npm)](https://www.npmjs.com/package/@dev-dga/react)
+[![Total npm downloads](https://img.shields.io/npm/dt/@dev-dga/react?label=downloads&logo=npm)](https://www.npmjs.com/package/@dev-dga/react)
+[![MIT license](https://img.shields.io/badge/license-MIT-blue)](https://github.com/DevDhaif/dev-dga-hub/blob/HEAD/LICENSE)
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://dev-dga-hub.vercel.app"><img src="https://raw.githubusercontent.com/DevDhaif/DevDhaif/main/assets/hub.jpg" width="100%" alt="The dev-dga documentation site, with a building permit form in English and Arabic."></a>
+      <h3>🧩 Component library</h3>
+      <p>65 accessible React 19 components with native right-to-left support and typed design tokens.</p>
+      <p><a href="https://dev-dga-hub.vercel.app">📖 Docs</a> &nbsp; <a href="https://github.com/DevDhaif/dev-dga-hub">⭐ Star it on GitHub</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://dev-dga-templates.vercel.app"><img src="https://raw.githubusercontent.com/DevDhaif/DevDhaif/main/assets/templates.jpg" width="100%" alt="The Arabic home page template, with a header, hero, and about section."></a>
+      <h3>📐 Page templates</h3>
+      <p>Platforms Code pages built only from @dev-dga components, in Arabic and English. Start with the home page template.</p>
+      <p><a href="https://dev-dga-templates.vercel.app">🌐 Live demo</a> &nbsp; <a href="https://github.com/DevDhaif/dev-dga-templates">💻 Source</a></p>
+    </td>
+  </tr>
+</table>
 
+```bash
+pnpm add @dev-dga/react @dev-dga/css @dev-dga/tokens
+```
 
+To see the components in a full app, open the [service console demo](https://dev-dga-demo.vercel.app). This is an independent project, not affiliated with the Digital Government Authority.
 
-<!-- <p><img  align="left" width="400" src="https://github-readme-stats.vercel.app/api/top-langs?username=devdhaif&show_icons=true&locale=en&layout=compact" alt="devdhaif" /></p> -->
+## 🗂️ More work
 
-<!-- <img width="45%" align="left" src="https://github-readme-stats.vercel.app/api?username=DevDhaif&count_private=true&theme=react&show_icons=true&locale=en" alt="devdhaif" /> -->
+- 📣 **[Try ADX](https://try-adx.vercel.app/)**: walks a client through launching an ad campaign, with a preview on real screens
+- 📈 **[Miyar Capital](https://miyar-front-end.vercel.app/)**: website for a Saudi investment company
+- 🎓 **[NeelainCom](https://github.com/DevDhaif/forum-10)**: question and answer platform for a college community of about 1,000 users, built with Laravel and Vue
+- 🌱 **[Thimar](https://thimar-eight.vercel.app)**: concept fintech site with a returns calculator ([source](https://github.com/DevDhaif/thimar))
+- 🔧 **[Meraki UI](https://github.com/merakiuilabs/merakiui/pull/79)**: right-to-left icon fix, merged into the open source library
 
+<h2 align="center">🛠️ Languages and tools</h2>
+<p align="center">
+  <img src="https://skillicons.dev/icons?theme=light&amp;i=ts,js,react,nextjs,tailwind,vue,flutter,laravel,php,nodejs,postgres,mysql,docker,git&amp;perline=7" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Vue, Flutter, Laravel, PHP, Node.js, PostgreSQL, MySQL, Docker, and Git">
+</p>
 
-
-<!-- [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=DevDhaif&count_private=true&theme=react)](https://github.com/anuraghazra/github-readme-stats) -->
-
-<img width="100%" align="center"   src="https://github-readme-stats.vercel.app/api?username=DevDhaif&count_private=true&theme=react&show_icons=true&bg_color=00000000&layout=compact" alt="devdhaif" />
-
-
-<br>
-
-
-<!-- [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=DevDhaif)](https://github.com/devdhaif/github-readme-stats) -->
-
-<img width="100%" align="center"  src="https://github-readme-streak-stats.herokuapp.com/?user=Devdhaif&count_private=true&theme=react&show_icons=true&bg_color=00000000&layout=compact" alt="devdhaif" />
-
-<br>
-
-<a href="https://github.com/kurt-liao/so-stats">
-<img
-height="200"
-src="https://so-stats-kurt-liao.vercel.app/api?user=18254538"
-/>
-</a>
-
-
-<br>
-
-
-
-
-<img align="center" width="100%" src="https://github-readme-stats.vercel.app/api/wakatime?username=Devdhaif&count_private=true&theme=react&show_icons=true&layout=compact&langs_count=6&bg_color=00000000" />
-
-<br>
-
-<img align="center" width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevDhaif&count_private=true&theme=react&show_icons=true&layout=compact&langs_count=6&bg_color=00000000" alt="devdhaif" />
-
-<!-- [![devdhaif's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=devdhaif)] -->
-
-<!-- [![wakatime](https://wakatime.com/badge/user/27d3ec9f-a012-4175-b8a4-ec0693f49b3f.svg)](https://wakatime.com/@DevDhaif) -->
-
+<h2 align="center">📊 GitHub activity</h2>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=DevDhaif&amp;mode=weekly&amp;theme=default&amp;hide_border=true" height="170" alt="Total contributions and weekly streak">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevDhaif&amp;layout=compact&amp;langs_count=6&amp;theme=default&amp;hide_border=true" height="170" alt="Most used languages">
+</p>
